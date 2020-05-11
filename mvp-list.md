@@ -1,4 +1,4 @@
-# Loot is a space where gamers can share recipes and keep track of ingredients for their favorite games
+Loot is a space where gamers can share recipes and keep track of ingredients for their favorite games
 
 # 1. Hosting on Heroku
 # 2. New account creation, login, and guest/demo login
