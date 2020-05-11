@@ -25,10 +25,11 @@
 | Variable Name  |    Type     |  Parameters |
 |----------|:-------------:|------:|
 | `id` | string | unique, not null, indexed, primary key |
-| `item_ids` |  |  |
-| `recipes` |  |  |
-| `pictures` |  |  |
-| `description` |  |  |
+| `name` | string | unique, not null |
+| `item_ids` | strings | unique |
+| `recipes` | strings | optional |
+| `pictures` | strings | optional |
+| `description` | string | optional |
 | `date` | date | not null |
 
 (pictures, recipes, and item_ids are arrays)
@@ -38,20 +39,21 @@
 | Variable Name  |    Type     |  Parameters |
 |----------|:-------------:|------:|
 | `id` | string | unique, not null, indexed, primary key |
-| `item_ids` |  |  |
-| `pictures` |  |  |
-| `description` |  |  |
+| `item_ids` | strings | not null, unique |
+| `quantities` | integers | not null |
+| `pictures` | strings | optional |
+| `description` | text | optional |
 | `date` | date | not null |
 
-(pictures and item_ids are arrays)
+(pictures, quantities, and item_ids are arrays)
 
 **`items`**
 
 | Variable Name  |    Type     |  Parameters |
 |----------|:-------------:|------:|
 | `id` | string | unique, not null, indexed, primary key |
-| `pictures` |  |  |
-| `description` |  |  |
+| `pictures` | strings | optional |
+| `description` | text | optional |
 | `date` | date | not null |
 
 (pictures is an array)
