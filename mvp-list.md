@@ -1,11 +1,4 @@
-MVP List:
-1. Users
-2. Items
-3. Comments
-4. Recipes
-5. Games
-
-Loot is a space where gamers can share recipes and keep track of ingredients for their favorite games
+# Loot is a space where gamers can share recipes and keep track of ingredients for their favorite games
 
 # 1. Hosting on Heroku
 # 2. New account creation, login, and guest/demo login
