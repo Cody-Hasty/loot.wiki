@@ -6,7 +6,7 @@ Welcome to the Loot wiki, please see the below links for a breakdown of this pro
 * [[Backend Routes|backend-routes]]
 * [[Frontend Routes|frontend-routes]]
 * [[Background and Overview|Background]]
-* [[Technologies and Technical Challenges|]]
+* [[Technologies and Technical Challenges|technologies]]
 * [[Group Members and Work Breakdown|Work-Breakdown]]
 
 Live demo:
