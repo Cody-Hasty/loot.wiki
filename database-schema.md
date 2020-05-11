@@ -15,9 +15,9 @@
 | Variable Name  |    Type     |  Parameters |
 |----------|:-------------:|------:|
 | `id` | string | unique, not null, indexed, primary key |
-| `user_id` |  |  |
-| `recipe_or_item_id` |  |  |
-| `body` |  |  |
+| `user_id` | string | not null |
+| `recipe_or_item_id` | string | not null |
+| `body` | text | not null |
 | `date` | date | not null |
 
 **`games`**
