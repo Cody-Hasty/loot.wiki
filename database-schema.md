@@ -28,8 +28,9 @@
 | `item_ids` |  |  |
 | `recipes` |  |  |
 | `pictures` |  |  |
-| `desc` |  |  |
+| `description` |  |  |
 | `date` | date | not null |
+(pictures, recipes, and item_ids are arrays)
 
 **`recipes`**
 
@@ -37,17 +38,18 @@
 |----------|:-------------:|------:|
 | `id` | string | unique, not null, indexed, primary key |
 | `item_ids` |  |  |
-| `picture` |  |  |
-| `desc` |  |  |
+| `pictures` |  |  |
+| `description` |  |  |
 | `date` | date | not null |
+
 
 **`items`**
 
 | Variable Name  |    Type     |  Parameters |
 |----------|:-------------:|------:|
 | `id` | string | unique, not null, indexed, primary key |
-| `picture` |  |  |
-| `desc` |  |  |
+| `pictures` |  |  |
+| `description` |  |  |
 | `date` | date | not null |
 
 ***
