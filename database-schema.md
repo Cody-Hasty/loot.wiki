@@ -4,7 +4,7 @@
 
 | Variable Name  |    Type     |  Parameters |
 |----------|:-------------:|------:|
-| `id` | integer | unique, not null, indexed, primary key |
+| `id` | string | unique, not null, indexed, primary key |
 | `email` | string | unique, not null |
 | `username` | string | not null |
 | `password` | string | not null |
