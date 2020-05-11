@@ -21,10 +21,10 @@ Loot is a space where gamers can share recipes and keep track of ingredients for
 - All users can see the recipes 
 - Only logged in users can create a recipe
 - Only the recipe's owner can delete it or modify it
-# 7. Items (1 day)
+# 6. Items (1 day)
 - All users can see an item's recipe
 - Unless an item is basic, clicking on it will generate the item's recipe
-# 6. Comments (1 day)
+# 7. Comments (1 day)
 - Everyone can see all the comments on a recipe
 - Only signed in users can comment
 - A user can create a comment/update/delete.
