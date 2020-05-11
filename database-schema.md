@@ -26,8 +26,8 @@
 |----------|:-------------:|------:|
 | `id` | string | unique, not null, indexed, primary key |
 | `item_ids` |  |  |
-| `pictures` |  |  |
 | `recipes` |  |  |
+| `pictures` |  |  |
 | `desc` |  |  |
 | `date` | date | not null |
 
@@ -36,9 +36,9 @@
 | Variable Name  |    Type     |  Parameters |
 |----------|:-------------:|------:|
 | `id` | string | unique, not null, indexed, primary key |
+| `item_ids` |  |  |
 | `picture` |  |  |
 | `desc` |  |  |
-| `item_ids` |  |  |
 | `date` | date | not null |
 
 **`items`**
