@@ -16,8 +16,8 @@
 |----------|:-------------:|------:|
 | `id` | string | unique, not null, indexed, primary key |
 | `user_id` |  |  |
-| `body` |  |  |
 | `recipe_or_item_id` |  |  |
+| `body` |  |  |
 | `date` | date | not null |
 
 **`games`**
@@ -25,9 +25,9 @@
 | Variable Name  |    Type     |  Parameters |
 |----------|:-------------:|------:|
 | `id` | string | unique, not null, indexed, primary key |
+| `item_ids` |  |  |
 | `pictures` |  |  |
 | `recipes` |  |  |
-| `item_ids` |  |  |
 | `desc` |  |  |
 | `date` | date | not null |
 
