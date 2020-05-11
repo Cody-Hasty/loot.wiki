@@ -5,7 +5,7 @@ Welcome to the Loot wiki, please see the below links for a breakdown of this pro
 * [[Sample State|sample-state]]
 * [[Backend Routes|backend-routes]]
 * [[Frontend Routes|frontend-routes]]
-* [[Background and Overview|]]
+* [[Background and Overview|Background]]
 * [[Technologies and Technical Challenges|]]
 * [[Group Members and Work Breakdown|Work-Breakdown]]
 
