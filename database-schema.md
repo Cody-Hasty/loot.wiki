@@ -8,6 +8,6 @@
 | `email` | string | unique, not null |
 | `username` | string | not null |
 | `password` | string | not null |
-| `date` | string | not null |
+| `date` | date | not null |
 
 ***
