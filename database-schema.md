@@ -41,7 +41,7 @@
 | `pictures` |  |  |
 | `description` |  |  |
 | `date` | date | not null |
-
+(pictures and item_ids are arrays)
 
 **`items`**
 
@@ -51,5 +51,6 @@
 | `pictures` |  |  |
 | `description` |  |  |
 | `date` | date | not null |
+(pictures is an array)
 
 ***
