@@ -39,11 +39,17 @@
 | Variable Name  |    Type     |  Parameters |
 |----------|:-------------:|------:|
 | `id` | string | unique, not null, indexed, primary key |
-| `item_ids` | strings | not null, unique |
-| `quantities` | integers | not null |
+| `ingredients` | object | not null |
 | `pictures` | strings | optional |
 | `description` | text | optional |
 | `date` | date | not null |
+
+Ingredients is an object containing key-value pairs:
+
+| Variable Name  |    Type     |  Parameters |
+|----------|:-------------:|------:|
+| `item_ids` | strings | not null, unique |
+| `quantities` | integers | not null |
 
 (pictures, quantities, and item_ids are arrays)
 
