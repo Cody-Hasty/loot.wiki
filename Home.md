@@ -10,4 +10,4 @@ Welcome to the Loot wiki, please see the below links for a breakdown of this pro
 * [[Group Members and Work Breakdown|Work-Breakdown]]
 
 Live demo:
-* Live Website
+* [[Live Website|https://lootncraft.herokuapp.com/]]
