@@ -1,7 +1,5 @@
 # Loot MERN Stack Schema
 
-***
-
 **`users`**
 
 | Variable Name  |    Type     |  Parameters |
