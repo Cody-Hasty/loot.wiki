@@ -5,4 +5,5 @@
 * [[Technology|technologies]]
 * [[Work Breakdown|work-breakdown]]
 <hr>
-[[Live Website|https://www.lootncraft.net/]]
+
+[**Live Website**](https://www.lootncraft.net/)
