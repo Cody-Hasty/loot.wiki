@@ -14,5 +14,5 @@
 # Version control system:
  * GitHub
 
-# Live vesion:
+# Live version:
  * Heroku
