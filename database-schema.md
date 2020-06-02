@@ -10,6 +10,8 @@
 | `password` | string | not null |
 | `date` | date | not null |
 
+
+
 **`comments`**
 
 | Variable Name  |    Type     |  Parameters |
@@ -19,6 +21,8 @@
 | `recipe_or_item_id` | string | not null |
 | `body` | text | not null |
 | `date` | date | not null |
+
+
 
 **`games`**
 
@@ -33,6 +37,8 @@
 | `date` | date | not null |
 
 (pictures, recipes, and item_ids are arrays)
+
+
 
 **`recipes`**
 
@@ -53,6 +59,8 @@ Ingredients is an object containing key-value pairs:
 | `ingredient_quantities` | integers | not null |
 
 (pictures, quantities, and item_ids are arrays)
+
+
 
 **`items`**
 
