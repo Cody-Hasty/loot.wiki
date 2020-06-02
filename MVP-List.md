@@ -22,4 +22,4 @@ Loot is a space where gamers can share recipes and keep track of ingredients for
 # 7. Comments (1 day)
 - Everyone can see all the comments on a recipe
 - Only signed in users can comment
-- A user can create a comment/update/delete.
+- A user can create/update/delete a comment.
