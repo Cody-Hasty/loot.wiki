@@ -1,5 +1,6 @@
 # Loot MERN Stack Schema
-***
+
+
 **`users`**
 
 | Variable Name  |    Type     |  Parameters |
@@ -10,7 +11,7 @@
 | `password` | string | not null |
 | `date` | date | not null |
 
-
+<br>
 
 **`comments`**
 
@@ -22,7 +23,7 @@
 | `body` | text | not null |
 | `date` | date | not null |
 
-
+<br>
 
 **`games`**
 
@@ -38,7 +39,7 @@
 
 (pictures, recipes, and item_ids are arrays)
 
-
+<br>
 
 **`recipes`**
 
@@ -60,7 +61,7 @@ Ingredients is an object containing key-value pairs:
 
 (pictures, quantities, and item_ids are arrays)
 
-
+<br>
 
 **`items`**
 
