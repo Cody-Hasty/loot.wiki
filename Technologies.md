@@ -1,18 +1,18 @@
-# Database: 
+## Database: 
  * MongoDB
 
-# Backend:
+## Backend:
  * Javascript
  * Axios
  * Node.js
 
-# Frontend: 
+## Frontend: 
  * Javascript
  * React
  * Redux
 
-# Version control system:
+## Version control system:
  * GitHub
 
-# Live version:
+## Live version:
  * Heroku
