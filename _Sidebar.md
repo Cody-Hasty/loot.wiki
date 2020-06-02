@@ -5,4 +5,4 @@
 * [[Technology|technologies]]
 * [[Work Breakdown|work-breakdown]]
 <hr>
-[[Live Website|https://lootncraft.herokuapp.com/]]
+[[Live Website|https://www.lootncraft.net/]]
